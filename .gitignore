@@ -1,0 +1,23 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Outputs / generated
+outputs/
+data/*results*.csv
+data/window_example.csv
+
+# Keep original big code local but don't upload
+paper_code/
